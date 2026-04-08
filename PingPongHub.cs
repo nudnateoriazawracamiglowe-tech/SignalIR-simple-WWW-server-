@@ -1,10 +1,11 @@
-﻿namespace PingPong
+﻿using Microsoft.AspNetCore.SignalR; 
+namespace PingPong
 {
     public class PingPongHub:Hub
     {
-        public void Ping()
+        public async Task Ping()
         {
-            Clients.All.SendAsync("pong");
+           await Clients.All.SendAsync("pong");
         }
     }
 }

@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Builder;
 namespace PingPong;
 
 
-public class Program : PingPongHub
+public class Program 
 {
     public static void Main(string[] args)
     {
